@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Testing &amp; Data — RhythmSense</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header id="site-header">
+    <a href="index.html" class="brand">
+      <img src="assets/rhythmsense-logo.png" alt="RhythmSense" />
+      <span class="brand-name">RhythmSense</span>
+    </a>
+    <nav>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="smart-drum-pad.html">The Pad</a>
+        <a href="contact.html" class="active">Testing</a>
+        <a href="staff.html">Our Team</a>
+        <a href="gallery.html">Gallery</a>
+      </div>
+      <a href="sign-in.html" class="btn-signin">Sign In</a>
+    </nav>
+  </header>
+
+  <!-- ── Page Hero ── -->
+  <div class="page-hero">
+    <span class="overline">// Testing &amp; Data</span>
+    <h1 class="page-title">
+      <span class="gradient">TESTING</span><br>
+      <span class="gradient">&amp; DATA</span>
+    </h1>
+    <p class="page-lead">Five tests were designed to evaluate whether RhythmSense performs as intended — covering hit detection, timing accuracy, dynamics, strike location, and user feedback.</p>
+  </div>
+
+  <!-- ── Tests ── -->
+  <div class="full-panel">
+    <span class="overline">// Performance Tests</span>
+    <h2 class="section-title gradient">THE 5 TESTS</h2>
+
+    <div class="test-grid">
+
+      <!-- Test 1 -->
+      <div class="test-card">
+        <div class="test-num">01</div>
+        <div>
+          <h3 class="test-name">HIT DETECTION TEST</h3>
+          <div class="test-meta">
+            <div class="meta-block">
+              <span class="meta-label">Purpose</span>
+              <p class="meta-text">Determine if the pad detects every drumstick hit.</p>
+            </div>
+            <div class="meta-block">
+              <span class="meta-label">Method</span>
+              <p class="meta-text">Player hits the pad 50 times at different speeds. Detected hits compared to actual hits.</p>
+            </div>
+          </div>
+          <div class="criteria-badge">At least 90% of all hits detected</div>
+          <div class="data-table-wrap">
+            <span class="meta-label">Sample Data</span>
+            <table class="data-table">
+              <thead><tr><th>Total Hits</th><th>Detected</th><th>Detection Rate</th></tr></thead>
+              <tbody>
+                <tr><td>50</td><td class="val">47</td><td class="val">94%</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Test 2 -->
+      <div class="test-card">
+        <div class="test-num">02</div>
+        <div>
+          <h3 class="test-name">TIMING ACCURACY TEST</h3>
+          <div class="test-meta">
+            <div class="meta-block">
+              <span class="meta-label">Purpose</span>
+              <p class="meta-text">Determine if the system can measure whether the player is early, late, or on time.</p>
+            </div>
+            <div class="meta-block">
+              <span class="meta-label">Method</span>
+              <p class="meta-text">Player performs a rhythm at 80 BPM. System records the timing of each hit against the expected beat.</p>
+            </div>
+          </div>
+          <div class="criteria-badge">Identify early and late hits within reasonable margin</div>
+          <div class="data-table-wrap">
+            <span class="meta-label">Sample Data — Timing Error (ms)</span>
+            <table class="data-table">
+              <thead><tr><th>Hit #</th><th>Error (ms)</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr><td>1</td><td class="val">+12ms</td><td>Late</td></tr>
+                <tr><td>2</td><td class="val">-5ms</td><td>Early</td></tr>
+                <tr><td>3</td><td class="val">+2ms</td><td>On Time</td></tr>
+                <tr><td>4</td><td class="val">+18ms</td><td>Late</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Test 3 -->
+      <div class="test-card">
+        <div class="test-num">03</div>
+        <div>
+          <h3 class="test-name">VELOCITY / DYNAMICS TEST</h3>
+          <div class="test-meta">
+            <div class="meta-block">
+              <span class="meta-label">Purpose</span>
+              <p class="meta-text">Determine if the pad can tell the difference between soft, medium, and loud hits.</p>
+            </div>
+            <div class="meta-block">
+              <span class="meta-label">Method</span>
+              <p class="meta-text">Player performs 15 soft hits, 15 medium hits, and 15 loud hits. Sensor values recorded and compared.</p>
+            </div>
+          </div>
+          <div class="criteria-badge">Sensor readings must increase as hit strength increases</div>
+          <div class="data-table-wrap">
+            <span class="meta-label">Average Sensor Values by Dynamic</span>
+            <table class="data-table">
+              <thead><tr><th>Hit Type</th><th>Avg. Sensor Value</th></tr></thead>
+              <tbody>
+                <tr><td>Soft</td><td class="val">320</td></tr>
+                <tr><td>Medium</td><td class="val">690</td></tr>
+                <tr><td>Loud</td><td class="val">1240</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Test 4 -->
+      <div class="test-card">
+        <div class="test-num">04</div>
+        <div>
+          <h3 class="test-name">STRIKE LOCATION TEST</h3>
+          <div class="test-meta">
+            <div class="meta-block">
+              <span class="meta-label">Purpose</span>
+              <p class="meta-text">Determine if the pad can estimate the general area where the stick hits.</p>
+            </div>
+            <div class="meta-block">
+              <span class="meta-label">Method</span>
+              <p class="meta-text">Player hits five zones: center, top, bottom, left, right. System compares sensor readings to estimate location.</p>
+            </div>
+          </div>
+          <div class="criteria-badge">Correctly identify hit zone at least 70% of the time</div>
+          <div class="data-table-wrap">
+            <span class="meta-label">Location Accuracy by Zone</span>
+            <table class="data-table">
+              <thead><tr><th>Zone</th><th>Accuracy</th></tr></thead>
+              <tbody>
+                <tr><td>Center</td><td class="val">80%</td></tr>
+                <tr><td>Top</td><td class="val">72%</td></tr>
+                <tr><td>Bottom</td><td class="val">70%</td></tr>
+                <tr><td>Left</td><td class="val">76%</td></tr>
+                <tr><td>Right</td><td class="val">74%</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Test 5 -->
+      <div class="test-card">
+        <div class="test-num">05</div>
+        <div>
+          <h3 class="test-name">USER FEEDBACK SURVEY</h3>
+          <div class="test-meta">
+            <div class="meta-block">
+              <span class="meta-label">Purpose</span>
+              <p class="meta-text">Determine if percussionists find the pad helpful and easy to use.</p>
+            </div>
+            <div class="meta-block">
+              <span class="meta-label">Method</span>
+              <p class="meta-text">Students test the prototype and answer survey questions about usefulness, comfort, feedback quality, and design.</p>
+            </div>
+          </div>
+          <div class="criteria-badge">Majority of users rate it as helpful and easy to use</div>
+          <div style="margin-top: 18px;">
+            <span class="meta-label">Survey Questions</span>
+            <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 10px;">
+              <div style="padding: 14px 18px; background: rgba(191,0,255,0.05); border: 1px solid var(--border); border-radius: 8px; font-size: 0.86rem; color: var(--dim);">Was the pad easy to use?</div>
+              <div style="padding: 14px 18px; background: rgba(191,0,255,0.05); border: 1px solid var(--border); border-radius: 8px; font-size: 0.86rem; color: var(--dim);">Did the feedback help you understand your performance?</div>
+              <div style="padding: 14px 18px; background: rgba(191,0,255,0.05); border: 1px solid var(--border); border-radius: 8px; font-size: 0.86rem; color: var(--dim);">Did the pad feel similar to a regular practice pad?</div>
+              <div style="padding: 14px 18px; background: rgba(191,0,255,0.05); border: 1px solid var(--border); border-radius: 8px; font-size: 0.86rem; color: var(--dim);">Would you use this product for daily practice?</div>
+              <div style="padding: 14px 18px; background: rgba(191,0,255,0.05); border: 1px solid var(--border); border-radius: 8px; font-size: 0.86rem; color: var(--dim);">What improvements would you suggest?</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ── Testing Results ── -->
+  <div class="two-col">
+    <div class="two-col-left">
+      <span class="overline">// Analysis</span>
+      <h2 class="section-title gradient">WHAT THE DATA SHOWS</h2>
+    </div>
+    <div class="two-col-right">
+      <p class="body-text">The testing data showed whether the prototype successfully detected hits, measured dynamics, and gave useful feedback. The pad detected most hits and showed clear differences between soft, medium, and loud strokes — confirming the sensor system works as intended.</p>
+      <p class="body-text">Strike location accuracy varied by zone and was lower than expected in some areas, indicating that sensor placement and software calibration need improvement in a future version. The data helps the team identify exactly what worked and what should be redesigned.</p>
+    </div>
+  </div>
+
+  <!-- ── Conclusion ── -->
+  <div class="full-panel">
+    <span class="overline">// Conclusion</span>
+    <h2 class="section-title gradient">FINAL CONCLUSION</h2>
+    <p class="body-text" style="max-width: 760px; margin-top: 6px;">The RhythmSense project showed that a smart percussion practice pad can be created using affordable sensors, a microcontroller, and a web-based feedback system. The prototype was successful in detecting drumstick hits and showing differences in playing dynamics, demonstrating the possibility of giving percussionists real-time feedback during practice.</p>
+    <p class="body-text" style="max-width: 760px; margin-top: 14px;">The main success was proving that sensor-based feedback can make a practice pad more useful than a traditional pad. The design created a strong foundation for future improvements, such as better hit-location detection, cleaner wiring, improved sensor calibration, and a more advanced app interface.</p>
+    <p class="body-text" style="max-width: 760px; margin-top: 14px;">Some challenges included sensor crosstalk, inconsistent readings, and difficulty detecting exact strike location — showing that the physical design of the pad is just as important as the electronics and software. Future versions should improve the sensor plate, use better signal conditioning, and possibly include additional sensors. Overall, RhythmSense meets the goal of creating a feedback-based practice tool and shows strong potential for future development.</p>
+  </div>
+
+  <!-- ── Website Q&A ── -->
+  <div class="full-panel">
+    <span class="overline">// Reflection</span>
+    <h2 class="section-title gradient">WEBSITE CONCLUSION QUESTIONS</h2>
+    <div class="qa-grid">
+      <div class="qa-item">
+        <p class="qa-q">What advantages does the web-based exchange of information have over bound printed materials?</p>
+        <p class="qa-a">Web-based information is easier to update, share, and access than printed materials. A website can include links, images, videos, graphs, and downloadable files, making the project easier to understand. It can also be viewed by teachers, classmates, and outside experts without needing a physical copy — and it can be updated instantly as the project evolves.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">What disadvantages does the web-based exchange of information have over bound printed materials?</p>
+        <p class="qa-a">Web-based information requires internet access and a working device, which may not always be available. Websites can also have technical issues, broken links, formatting problems, or privacy concerns. Printed materials are sometimes easier to read, mark up, and preserve without depending on technology — and they don't disappear if a server goes offline.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <span class="footer-brand">RHYTHMSENSE</span>
+    <div class="footer-links">
+      <a href="research.html">Research Paper</a>
+      <a href="gallery.html">Gallery</a>
+    </div>
+    <span class="footer-note">Engineering Design © 2025</span>
+  </footer>
+
+  <script>
+    const hdr = document.getElementById('site-header');
+    window.addEventListener('scroll', () => hdr.classList.toggle('scrolled', scrollY > 50));
+  </script>
+</body>
+</html>

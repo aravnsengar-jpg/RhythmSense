@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Pad — RhythmSense</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header id="site-header">
+    <a href="index.html" class="brand">
+      <img src="assets/rhythmsense-logo.png" alt="RhythmSense" />
+      <span class="brand-name">RhythmSense</span>
+    </a>
+    <nav>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="smart-drum-pad.html" class="active">The Pad</a>
+        <a href="contact.html">Testing</a>
+        <a href="staff.html">Our Team</a>
+        <a href="gallery.html">Gallery</a>
+      </div>
+      <a href="sign-in.html" class="btn-signin">Sign In</a>
+    </nav>
+  </header>
+
+  <!-- ── Page Hero ── -->
+  <div class="page-hero">
+    <span class="overline">// Our Solution</span>
+    <h1 class="page-title">
+      <span class="gradient">THE</span><br>
+      <span class="gradient">SMART</span><br>
+      <span class="stroke">DRUM PAD</span>
+    </h1>
+    <p class="page-lead">A 9-inch circular practice pad with five piezoelectric sensors, an ESP32 microcontroller, and a web-based feedback interface.</p>
+  </div>
+
+  <!-- ── Our Solution ── -->
+  <div class="two-col">
+    <div class="two-col-left">
+      <span class="overline">// Team's Solution</span>
+      <h2 class="section-title gradient">RHYTHMSENSE: THE SMART PRACTICE PAD</h2>
+    </div>
+    <div class="two-col-right">
+      <p class="body-text">Our team's solution is RhythmSense — a smart practice pad that uses sensors to detect drumstick hits and provide feedback to the player. The prototype uses a 3D-printed base, a sensor plate, piezoelectric sensors, foam layers, and a silicone playing surface.</p>
+      <p class="body-text">The sensors connect to an ESP32 microcontroller, which reads the signals and sends data to a computer-based interface. RhythmSense is designed to help percussionists answer the important practice questions they face when practicing alone.</p>
+    </div>
+  </div>
+
+  <!-- ── Why It Should Work ── -->
+  <section class="features">
+    <div class="feature-row">
+      <div class="feat-num">01</div>
+      <div>
+        <span class="feat-tag">Sensors</span>
+        <h2 class="feat-title">PIEZO SENSORS DETECT EVERY HIT</h2>
+      </div>
+      <p class="feat-body">Piezoelectric sensors detect vibration from drumstick hits. By placing multiple sensors under the pad, the system can estimate where the hit occurred and how strong it was — each hit generates a measurable electrical signal.</p>
+    </div>
+    <div class="feature-row">
+      <div class="feat-num">02</div>
+      <div>
+        <span class="feat-tag">Microcontroller</span>
+        <h2 class="feat-title">ESP32 READS AND SENDS DATA</h2>
+      </div>
+      <p class="feat-body">The ESP32 reads analog sensor values and sends them to the feedback interface in real time. It can measure timing between hits, compare against a target BPM, and identify which sensor triggered the strongest response to estimate strike location.</p>
+    </div>
+    <div class="feature-row">
+      <div class="feat-num">03</div>
+      <div>
+        <span class="feat-tag">Interface</span>
+        <h2 class="feat-title">WEB INTERFACE SHOWS FEEDBACK</h2>
+      </div>
+      <p class="feat-body">A web-based feedback interface displays hit strength, timing accuracy, and strike location in real time. Players can see graphs, accuracy scores, and session data that help them understand where their practice needs improvement.</p>
+    </div>
+  </section>
+
+  <!-- ── Prototype Description + Pad Diagram ── -->
+  <div class="two-col">
+    <div class="two-col-left">
+      <span class="overline">// Sensor Layout</span>
+      <h2 class="section-title">5-SENSOR ARRAY</h2>
+      <p class="body-text" style="margin-top: 8px;">Five sensors are positioned inside the pad: one at the center and one each toward the top, bottom, left, and right edges. This arrangement lets the system estimate which general zone the stick hit by comparing which sensors registered the strongest signal.</p>
+      <div class="pad-wrap">
+        <div class="pad-diagram">
+          <div class="sensor-dot"><span class="s-label">Center</span></div>
+          <div class="sensor-dot"><span class="s-label">Top</span></div>
+          <div class="sensor-dot"><span class="s-label">Bottom</span></div>
+          <div class="sensor-dot"><span class="s-label">Left</span></div>
+          <div class="sensor-dot"><span class="s-label">Right</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="two-col-right">
+      <span class="overline">// Prototype Components</span>
+      <h2 class="section-title">WHAT'S INSIDE</h2>
+      <div style="margin-top: 8px; display: flex; flex-direction: column; gap: 14px;">
+        <div style="display: flex; gap: 16px; align-items: flex-start; padding: 18px 0; border-bottom: 1px solid var(--border);">
+          <span style="font-family:'Bebas Neue',sans-serif; font-size:1.4rem; -webkit-text-stroke:1px rgba(191,0,255,0.5); color:transparent; min-width:36px;">01</span>
+          <div><p style="font-size:0.95rem;font-weight:600;color:var(--text);margin-bottom:4px;">9-inch circular practice pad</p><p style="font-size:0.85rem;color:var(--dim);">Standard size pad base with a responsive playing surface feel</p></div>
+        </div>
+        <div style="display: flex; gap: 16px; align-items: flex-start; padding: 18px 0; border-bottom: 1px solid var(--border);">
+          <span style="font-family:'Bebas Neue',sans-serif; font-size:1.4rem; -webkit-text-stroke:1px rgba(191,0,255,0.5); color:transparent; min-width:36px;">02</span>
+          <div><p style="font-size:0.95rem;font-weight:600;color:var(--text);margin-bottom:4px;">3D-printed outer shell &amp; sensor plate</p><p style="font-size:0.85rem;color:var(--dim);">CAD-designed housing and internal mounting plate for the sensors</p></div>
+        </div>
+        <div style="display: flex; gap: 16px; align-items: flex-start; padding: 18px 0; border-bottom: 1px solid var(--border);">
+          <span style="font-family:'Bebas Neue',sans-serif; font-size:1.4rem; -webkit-text-stroke:1px rgba(191,0,255,0.5); color:transparent; min-width:36px;">03</span>
+          <div><p style="font-size:0.95rem;font-weight:600;color:var(--text);margin-bottom:4px;">5 Piezoelectric sensors</p><p style="font-size:0.85rem;color:var(--dim);">Mounted to the sensor plate at center and four cardinal positions</p></div>
+        </div>
+        <div style="display: flex; gap: 16px; align-items: flex-start; padding: 18px 0; border-bottom: 1px solid var(--border);">
+          <span style="font-family:'Bebas Neue',sans-serif; font-size:1.4rem; -webkit-text-stroke:1px rgba(191,0,255,0.5); color:transparent; min-width:36px;">04</span>
+          <div><p style="font-size:0.95rem;font-weight:600;color:var(--text);margin-bottom:4px;">EVA foam + silicone surface</p><p style="font-size:0.85rem;color:var(--dim);">Cushioning layer for natural rebound and a silicone playing surface</p></div>
+        </div>
+        <div style="display: flex; gap: 16px; align-items: flex-start; padding: 18px 0;">
+          <span style="font-family:'Bebas Neue',sans-serif; font-size:1.4rem; -webkit-text-stroke:1px rgba(191,0,255,0.5); color:transparent; min-width:36px;">05</span>
+          <div><p style="font-size:0.95rem;font-weight:600;color:var(--text);margin-bottom:4px;">ESP32 Nano + USB connection</p><p style="font-size:0.85rem;color:var(--dim);">Reads all sensor data and streams to the web feedback interface</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Construction Steps ── -->
+  <div class="full-panel">
+    <span class="overline">// Build Process</span>
+    <h2 class="section-title gradient">CONSTRUCTION PROCESS</h2>
+    <div class="steps-grid">
+      <div class="step-item">
+        <div class="step-num">01</div>
+        <p class="step-text">Design the circular pad base in CAD software</p>
+      </div>
+      <div class="step-item">
+        <div class="step-num">02</div>
+        <p class="step-text">3D print the outer shell</p>
+      </div>
+      <div class="step-item">
+        <div class="step-num">03</div>
+        <p class="step-text">3D print or cut the internal sensor plate</p>
+      </div>
+      <div class="step-item">
+        <div class="step-num">04</div>
+        <p class="step-text">Mount the five piezoelectric sensors to the sensor plate</p>
+      </div>
+      <div class="step-item">
+        <div class="step-num">05</div>
+        <p class="step-text">Wire the sensors to the ESP32 analog input pins</p>
+      </div>
+      <div class="step-item">
+        <div class="step-num">06</div>
+        <p class="step-text">Add protective resistors and voltage protection circuits</p>
+      </div>
+      <div class="step-item">
+        <div class="step-num">07</div>
+        <p class="step-text">Place EVA foam and silicone layers above the sensor plate</p>
+      </div>
+      <div class="step-item">
+        <div class="step-num">08</div>
+        <p class="step-text">Connect the ESP32 to the computer via USB</p>
+      </div>
+      <div class="step-item">
+        <div class="step-num">09</div>
+        <p class="step-text">Program the ESP32 to read and transmit sensor values</p>
+      </div>
+      <div class="step-item">
+        <div class="step-num">10</div>
+        <p class="step-text">Build the website or app interface for feedback display</p>
+      </div>
+      <div class="step-item">
+        <div class="step-num">11</div>
+        <p class="step-text">Test hit detection, velocity, timing, and location accuracy</p>
+      </div>
+      <div class="step-item">
+        <div class="step-num">12</div>
+        <p class="step-text">Adjust sensor placement and software calibration as needed</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Timeline ── -->
+  <div class="full-panel" style="border-bottom: 1px solid var(--border);">
+    <span class="overline">// Project Schedule</span>
+    <h2 class="section-title gradient">10-WEEK TIMELINE</h2>
+    <div class="timeline-table">
+      <div class="timeline-row"><div class="t-week">Week 01</div><div class="t-task">Research existing drum pads and sensor options</div></div>
+      <div class="timeline-row"><div class="t-week">Week 02</div><div class="t-task">Create sketches and CAD model of the pad base</div></div>
+      <div class="timeline-row"><div class="t-week">Week 03</div><div class="t-task">3D print first prototype shell</div></div>
+      <div class="timeline-row"><div class="t-week">Week 04</div><div class="t-task">Mount piezo sensors and wire the circuit</div></div>
+      <div class="timeline-row"><div class="t-week">Week 05</div><div class="t-task">Program ESP32 for sensor readings</div></div>
+      <div class="timeline-row"><div class="t-week">Week 06</div><div class="t-task">Build basic website or app interface</div></div>
+      <div class="timeline-row"><div class="t-week">Week 07</div><div class="t-task">Test hit detection and timing accuracy</div></div>
+      <div class="timeline-row"><div class="t-week">Week 08</div><div class="t-task">Improve sensor placement and reduce crosstalk</div></div>
+      <div class="timeline-row"><div class="t-week">Week 09</div><div class="t-task">Collect final testing data</div></div>
+      <div class="timeline-row"><div class="t-week">Week 10</div><div class="t-task">Complete final report, website, and presentation</div></div>
+    </div>
+  </div>
+
+  <!-- ── Materials & Cost ── -->
+  <div class="full-panel">
+    <span class="overline">// Budget</span>
+    <h2 class="section-title gradient">MATERIALS &amp; COST</h2>
+    <table class="cost-table">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Purpose</th>
+          <th>Est. Cost</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>ESP32 Nano</td><td>Reads sensor data and sends it to computer</td><td>$15</td></tr>
+        <tr><td>Piezoelectric sensors (×5)</td><td>Detect drumstick hits and vibration</td><td>$10</td></tr>
+        <tr><td>Resistors and wires</td><td>Circuit connections and sensor protection</td><td>$5</td></tr>
+        <tr><td>EVA foam</td><td>Cushioning and rebound control</td><td>$8</td></tr>
+        <tr><td>Silicone sheet</td><td>Playing surface</td><td>$15</td></tr>
+        <tr><td>3D printing filament</td><td>Outer shell and internal parts</td><td>$20</td></tr>
+        <tr><td>Sensor plate material</td><td>Holds sensors inside the pad</td><td>$5</td></tr>
+        <tr><td>USB cable</td><td>Connects ESP32 to computer</td><td>$5</td></tr>
+        <tr><td>Adhesive / mounting tape</td><td>Secures sensors and layers</td><td>$5</td></tr>
+        <tr class="total-row"><td>Total Estimated Cost</td><td></td><td>$88</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ── CTA ── -->
+  <section class="cta-band">
+    <span class="overline">// See the Data</span>
+    <h2 class="cta-title">HOW DID<br>IT PERFORM?</h2>
+    <p>View the testing results — five tests covering hit detection, timing, dynamics, location, and user feedback.</p>
+    <a href="contact.html" class="btn-primary">View Testing</a>
+  </section>
+
+  <footer>
+    <span class="footer-brand">RHYTHMSENSE</span>
+    <div class="footer-links">
+      <a href="research.html">Research Paper</a>
+      <a href="gallery.html">Gallery</a>
+    </div>
+    <span class="footer-note">Engineering Design © 2025</span>
+  </footer>
+
+  <script>
+    const hdr = document.getElementById('site-header');
+    window.addEventListener('scroll', () => hdr.classList.toggle('scrolled', scrollY > 50));
+  </script>
+</body>
+</html>
